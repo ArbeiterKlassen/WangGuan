@@ -35,7 +35,7 @@ document.write('    <script type="text/javascript" src="../js/vditor.min.js"></s
 document.write('    <script type="text/javascript" src="../js/article-detail.js"></script>')
 document.write('    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML"></script>')
 document.write('    <script src="https://cdn.staticfile.org/layer/3.1.1/layer.js"></script>')
-document.write('    <script>document.body.oncopy = function() {layer.msg("复制成功。本站原创内容适用 MITNC-1.0，转载及另署许可的内容请遵循原声明。");};</script>')
+document.write('    <script>document.body.oncopy = function() {layer.msg("复制成功。本站原创内容适用 MITNC-1.1，转载及另署许可的内容请遵循原声明。");};</script>')
 document.write('    <script type="text/x-mathjax-config">')
 document.write('    MathJax.Hub.Config({')
 document.write('        showProcessingMessages: false, //关闭js加载过程信息')

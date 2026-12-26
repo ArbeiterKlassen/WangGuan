@@ -8,4 +8,4 @@ document.write('    <script type="text/javascript" src="../js/base.js"></script>
 document.write('    <script type="text/javascript" src="../js/d-audio.js"></script>')
 document.write('    <script type="text/javascript" src="../js/myPagination.js"></script>')
 document.write('    <script src="https://cdn.staticfile.org/layer/3.1.1/layer.js"></script>')
-document.write('    <script>document.body.oncopy = function() {layer.msg("复制成功。本站原创内容适用 MITNC-1.0，转载及另署许可的内容请遵循原声明。");};</script>')
+document.write('    <script>document.body.oncopy = function() {layer.msg("复制成功。本站原创内容适用 MITNC-1.1，转载及另署许可的内容请遵循原声明。");};</script>')
